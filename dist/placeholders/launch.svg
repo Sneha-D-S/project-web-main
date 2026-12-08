@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1E7"/>
+      <stop offset="1" stop-color="#F8D8C8"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h600v300H0z"/>
+  <circle cx="97" cy="64" r="56" fill="#F8D1A8"/>
+  <rect x="127" y="44" width="350" height="220" rx="22" fill="#fff" opacity=".94"/>
+  <rect x="154" y="71" width="145" height="13" rx="6.5" fill="#F3C8B2"/>
+  <rect x="154" y="103" width="290" height="8" rx="4" fill="#F0E4DF"/>
+  <rect x="154" y="121" width="213" height="8" rx="4" fill="#F0E4DF"/>
+  <rect x="154" y="151" width="296" height="85" rx="14" fill="#FFF0E8"/>
+  <path d="M188 213c31-38 54-39 79-14 26-35 47-40 79-5 17-21 34-27 64-12v54H188v-23Z" fill="#EB9C83"/>
+  <circle cx="252" cy="181" r="12" fill="#F6C96D"/>
+  <path d="M404 173c-25-3-39 15-35 32 4 16 24 20 37 6 13-14 20-30 20-30s-8-6-22-8Z" fill="#F37E69"/>
+  <path d="M407 169c9-13 24-17 39-13-3 15-10 25-25 31" stroke="#7BAE91" stroke-width="6" stroke-linecap="round"/>
+</svg>
